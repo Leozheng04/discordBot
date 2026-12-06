@@ -1,6 +1,6 @@
 # My Discord Bot 🎲
 
-I built this bot in Python for my Discord server. It turns our inside jokes into chat replies, sends GIFs, and plays music while we hang out in voice chat. Mention Aaron and the bot replies with an Eren Yeager GIF. Type `!hug @friend` and it sends a random hug message and GIF.
+I built this bot in Python for my Discord server. It turns our inside jokes into chat replies, sends GIFs, and plays music while we hang out in voice chat. Type `!hug @friend` and it sends a random hug message and GIF.
 
 [![One of the anime hug GIFs used by the bot](https://media1.tenor.com/m/7GTjT4Z2V6YAAAAd/anime-hug.gif)](https://tenor.com/view/anime-hug-gif-26637494)
 
